@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=KARTICK%20KUMAR&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Engineering%20Student&descAlignY=58&animation=fadeIn" alt="Kartick Kumar banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=N.KARTICK%20KUMAR&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Engineering%20Student&descAlignY=58&animation=fadeIn" alt="Kartick Kumar banner"/>
 </p>
 
 <h3 align="center">Hi there 👋</h3>
