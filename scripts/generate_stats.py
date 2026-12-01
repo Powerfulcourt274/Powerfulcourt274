@@ -3,9 +3,9 @@
 from GitHub's GraphQL API (no third-party servers).
 
 Usage:
-  GITHUB_TOKEN=... python3 scripts/generate_stats.py AyushDey10
-  python3 scripts/generate_stats.py AyushDey10 --mock         # fake data, for design preview
-  python3 scripts/generate_stats.py AyushDey10 --placeholder  # "sync pending" cards
+  GITHUB_TOKEN=... python3 scripts/generate_stats.py Powerfulcourt274
+  python3 scripts/generate_stats.py Powerfulcourt274 --mock         # fake data, for design preview
+  python3 scripts/generate_stats.py Powerfulcourt274 --placeholder  # "sync pending" cards
 """
 import sys, os, json, urllib.request, random, datetime
 from xml.sax.saxutils import escape as esc
@@ -80,7 +80,7 @@ def mock():
     return dict(langs=[['Python',52000,'#3572A5'],['Jupyter Notebook',30000,'#DA5B0B'],['JavaScript',16000,'#f1e05a'],['TypeScript',9000,'#3178c6'],['HTML',6000,'#e34c26'],['CSS',4000,'#563d7c']], days=days, total=sum(c for _, c in days), commits=412, prs=17, issues=6, repos=24, stars=9, followers=14, streak=19,
                 top=[dict(name=n, url="", lang=l, color=c, n=k) for n, l, c, k in [
                     ("KrishiMitra_AI", "Python", "#3572A5", 164), ("AI-Traffic-Management", "Python", "#3572A5", 97),
-                    ("AI_Flood_Prediction", "Jupyter Notebook", "#DA5B0B", 61), ("AyushDey10", "Markdown", "#083fa1", 33),
+                    ("AI_Flood_Prediction", "Jupyter Notebook", "#DA5B0B", 61), ("Powerfulcourt274", "Markdown", "#083fa1", 33),
                     ("portfolio", "TypeScript", "#3178c6", 21)]])
 
 
