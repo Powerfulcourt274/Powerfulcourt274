@@ -47,11 +47,11 @@ Currently strengthening my foundations in Python, C, and web development.
 <table>
 <tr>
 <td align="center" width="50%"><a href="https://github.com/Powerfulcourt274/campus-fix"><img src="assets/project-01.svg" width="100%" alt="Campus Fix project" /></a></td>
-<td align="center" width="50%"><a href="https://github.com/Powerfulcourt274/ZERO"><img src="assets/project-02.svg" width="100%" alt="ZERO recycling marketplace project" /></a></td>
+<td align="center" width="50%"><a href="https://github.com/Powerfulcourt274/SMART-MARKS-AND-GPA-PLANNER"><img src="assets/project-02.svg" width="100%" alt="Smart Marks and GPA Planner project" /></a></td>
 </tr>
 <tr>
 <td align="center" width="50%"><a href="https://github.com/Powerfulcourt274/Campus-find"><img src="assets/project-03.svg" width="100%" alt="Campus Find project" /></a></td>
-<td align="center" width="50%"><a href="https://github.com/Powerfulcourt274/SMART-MARKS-AND-GPA-PLANNER"><img src="assets/project-04.svg" width="100%" alt="Smart Marks and GPA Planner project" /></a></td>
+<td align="center" width="50%"><a href="https://github.com/Powerfulcourt274?tab=repositories"><img src="assets/project-04.svg" width="100%" alt="Smart Marks and GPA Planner project" /></a></td>
 </tr>
 </table>
 </div>
