@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" width="440" height="300" role="img" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace">
+<defs>
+<linearGradient id="cb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080D20"/><stop offset="1" stop-color="#0F0A26"/></linearGradient>
+<linearGradient id="bd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="440" y2="300"><stop offset="0" stop-color="#FF3D9A"/><stop offset="0.5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#FF3D9A"/>
+<animateTransform attributeName="gradientTransform" type="rotate" from="0 220.0 150.0" to="360 220.0 150.0" dur="8s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF3D9A" stop-opacity="0"/><stop offset="1" stop-color="#FF3D9A" stop-opacity="0.18"/></linearGradient>
+<radialGradient id="gw" cx="0.9" cy="0" r="0.8"><stop offset="0" stop-color="#FF3D9A" stop-opacity="0.28"/><stop offset="1" stop-color="#FF3D9A" stop-opacity="0"/></radialGradient>
+<clipPath id="cc"><rect x="1" y="1" width="438" height="298" rx="18"/></clipPath>
+<pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#2A3A70" stroke-width="0.6" opacity="0.4"/></pattern>
+<filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+
+<rect x="1" y="1" width="438" height="298" rx="18" fill="url(#cb)"/>
+<g clip-path="url(#cc)">
+<rect width="440" height="300" fill="url(#gr)"/><rect width="440" height="300" fill="url(#gw)"/>
+<rect y="-60" width="440" height="60" fill="url(#sc)"><animate attributeName="y" values="-60;300" dur="8s" repeatCount="indefinite"/></rect>
+<g transform="translate(28 30)"><rect width="56" height="56" rx="16" fill="#FF3D9A" fill-opacity="0.12" stroke="#FF3D9A" stroke-opacity="0.6" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite"/></rect><g transform="translate(12.00 12.00) scale(1.3333)" fill="#FF3D9A"><path d="m13.13 22.19-1.63-3.83c1.57-.58 3.04-1.36 4.4-2.27zM5.64 12.5l-3.83-1.63 6.1-2.77C7 9.46 6.22 10.93 5.64 12.5M21.61 2.39S16.66.269 11 5.93c-2.19 2.19-3.5 4.6-4.35 6.71-.28.75-.09 1.57.46 2.13l2.13 2.12c.55.56 1.37.74 2.12.46A19.1 19.1 0 0 0 18.07 13c5.66-5.66 3.54-10.61 3.54-10.61m-7.07 7.07c-.78-.78-.78-2.05 0-2.83s2.05-.78 2.83 0c.77.78.78 2.05 0 2.83s-2.05.78-2.83 0m-5.66 7.07-1.41-1.41zM6.24 22l3.64-3.64c-.34-.09-.67-.24-.97-.45L4.83 22zM2 22h1.41l4.77-4.76-1.42-1.41L2 20.59zm0-2.83 4.09-4.08c-.21-.3-.36-.62-.45-.97L2 17.76z"/></g></g>
+<text x="414" y="42" text-anchor="end" font-size="12" letter-spacing="3" fill="#8091BB">PRJ_04</text>
+<g transform="translate(414 58)"><circle cx="-4" cy="0" r="3.4" fill="#B6FF3B"><animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite"/></circle><text x="-14" y="4" text-anchor="end" font-size="10.5" letter-spacing="2" fill="#B6FF3B">ACTIVE</text></g>
+<text x="28" y="124" font-family="'Orbitron','Rajdhani','Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">More Experiments</text>
+<text x="28" y="146" font-size="12.2" fill="#FF3D9A" letter-spacing="0.4">Web · Practice · AI/ML</text>
+<text x="28" y="176" font-size="12.4" fill="#B6C3E8">I also work on web development, programming practice,</text>
+<text x="28" y="195" font-size="12.4" fill="#B6C3E8">and experiments across software engineering and AI/ML.</text>
+<rect x="28" y="232" width="43" height="24" rx="12" fill="#FF3D9A" fill-opacity="0.09" stroke="#FF3D9A" stroke-opacity="0.5"/><text x="50" y="248" text-anchor="middle" font-size="11" fill="#E6EDFF">Web</text>
+<rect x="79.3" y="232" width="43" height="24" rx="12" fill="#FF3D9A" fill-opacity="0.09" stroke="#FF3D9A" stroke-opacity="0.5"/><text x="101" y="248" text-anchor="middle" font-size="11" fill="#E6EDFF">DSA</text>
+<rect x="130.6" y="232" width="58" height="24" rx="12" fill="#FF3D9A" fill-opacity="0.09" stroke="#FF3D9A" stroke-opacity="0.5"/><text x="159" y="248" text-anchor="middle" font-size="11" fill="#E6EDFF">AI/ML</text>
+<text x="28" y="282" font-size="12" font-weight="700" letter-spacing="2.5" fill="#FF3D9A">EXPLORE ALL REPOS <tspan>↗<animate attributeName="dx" values="0;5;0" dur="1.6s" repeatCount="indefinite"/></tspan></text>
+</g>
+<rect x="1" y="1" width="438" height="298" rx="18" fill="none" stroke="url(#bd)" stroke-width="1.8" opacity="0.85"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 64" width="172" height="64" role="img" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace">
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1230"/><stop offset="1" stop-color="#140B2C"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="1" y="1" width="170" height="62" rx="16"/></clipPath>
+</defs>
+
+<rect x="1" y="1" width="170" height="62" rx="16" fill="url(#b)" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.25;0.9;0.25" dur="3.4s" repeatCount="indefinite"/></rect>
+<g clip-path="url(#c)"><rect y="-5" width="40" height="74" fill="url(#sh)" transform="skewX(-20)"><animate attributeName="x" values="-60;212;212" keyTimes="0;0.3;1" dur="5s" begin="-0s" repeatCount="indefinite"/></rect></g>
+<circle cx="34" cy="32" r="20" fill="#FFFFFF" fill-opacity="0.12"/>
+<g transform="translate(21.00 19.00) scale(1.0833)" fill="#FFFFFF"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></g>
+<text x="64" y="29" font-size="12.5" font-weight="800" letter-spacing="1.6" fill="#FFFFFF">X / TWITTER</text>
+<text x="64" y="46" font-size="10.5" fill="#8091BB">@therealayushx10</text>
+</svg>

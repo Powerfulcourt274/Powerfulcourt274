@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" width="440" height="300" role="img" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace">
+<defs>
+<linearGradient id="cb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080D20"/><stop offset="1" stop-color="#0F0A26"/></linearGradient>
+<linearGradient id="bd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="440" y2="300"><stop offset="0" stop-color="#22E4FF"/><stop offset="0.5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#FF3D9A"/>
+<animateTransform attributeName="gradientTransform" type="rotate" from="0 220.0 150.0" to="360 220.0 150.0" dur="8s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22E4FF" stop-opacity="0"/><stop offset="1" stop-color="#22E4FF" stop-opacity="0.18"/></linearGradient>
+<radialGradient id="gw" cx="0.9" cy="0" r="0.8"><stop offset="0" stop-color="#22E4FF" stop-opacity="0.28"/><stop offset="1" stop-color="#22E4FF" stop-opacity="0"/></radialGradient>
+<clipPath id="cc"><rect x="1" y="1" width="438" height="298" rx="18"/></clipPath>
+<pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#2A3A70" stroke-width="0.6" opacity="0.4"/></pattern>
+<filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+
+<rect x="1" y="1" width="438" height="298" rx="18" fill="url(#cb)"/>
+<g clip-path="url(#cc)">
+<rect width="440" height="300" fill="url(#gr)"/><rect width="440" height="300" fill="url(#gw)"/>
+<rect y="-60" width="440" height="60" fill="url(#sc)"><animate attributeName="y" values="-60;300" dur="6s" repeatCount="indefinite"/></rect>
+<g transform="translate(28 30)"><rect width="56" height="56" rx="16" fill="#22E4FF" fill-opacity="0.12" stroke="#22E4FF" stroke-opacity="0.6" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite"/></rect><g transform="translate(12.00 12.00) scale(1.3333)" fill="#22E4FF"><path d="M12 9a2 2 0 0 1-2-2 2 2 0 0 1 2-2c1.11 0 2 .89 2 2a2 2 0 0 1-2 2m0 5a2 2 0 0 1-2-2 2 2 0 0 1 2-2c1.11 0 2 .89 2 2a2 2 0 0 1-2 2m0 5a2 2 0 0 1-2-2 2 2 0 0 1 2-2c1.11 0 2 .89 2 2a2 2 0 0 1-2 2m8-9h-3V8.86c1.72-.45 3-2 3-3.86h-3V4a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v1H4c0 1.86 1.28 3.41 3 3.86V10H4c0 1.86 1.28 3.41 3 3.86V15H4c0 1.86 1.28 3.41 3 3.86V20a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1.14c1.72-.45 3-2 3-3.86h-3v-1.14c1.72-.45 3-2 3-3.86"/></g></g>
+<text x="414" y="42" text-anchor="end" font-size="12" letter-spacing="3" fill="#8091BB">PRJ_02</text>
+<g transform="translate(414 58)"><circle cx="-4" cy="0" r="3.4" fill="#B6FF3B"><animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite"/></circle><text x="-14" y="4" text-anchor="end" font-size="10.5" letter-spacing="2" fill="#B6FF3B">ACTIVE</text></g>
+<text x="28" y="124" font-family="'Orbitron','Rajdhani','Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">AI Traffic Management</text>
+<text x="28" y="146" font-size="12.2" fill="#22E4FF" letter-spacing="0.4">Traffic Analysis &amp; Signal Optimization</text>
+<text x="28" y="176" font-size="12.4" fill="#B6C3E8">A computer-vision prototype designed to analyze</text>
+<text x="28" y="195" font-size="12.4" fill="#B6C3E8">vehicle movement, estimate traffic density, and</text>
+<text x="28" y="214" font-size="12.4" fill="#B6C3E8">explore adaptive signal recommendations.</text>
+<rect x="28" y="232" width="65" height="24" rx="12" fill="#22E4FF" fill-opacity="0.09" stroke="#22E4FF" stroke-opacity="0.5"/><text x="60" y="248" text-anchor="middle" font-size="11" fill="#E6EDFF">Python</text>
+<rect x="100.6" y="232" width="50" height="24" rx="12" fill="#22E4FF" fill-opacity="0.09" stroke="#22E4FF" stroke-opacity="0.5"/><text x="126" y="248" text-anchor="middle" font-size="11" fill="#E6EDFF">YOLO</text>
+<rect x="159.0" y="232" width="65" height="24" rx="12" fill="#22E4FF" fill-opacity="0.09" stroke="#22E4FF" stroke-opacity="0.5"/><text x="191" y="248" text-anchor="middle" font-size="11" fill="#E6EDFF">OpenCV</text>
+<rect x="231.6" y="232" width="72" height="24" rx="12" fill="#22E4FF" fill-opacity="0.09" stroke="#22E4FF" stroke-opacity="0.5"/><text x="267" y="248" text-anchor="middle" font-size="11" fill="#E6EDFF">FastAPI</text>
+<rect x="311.29999999999995" y="232" width="58" height="24" rx="12" fill="#22E4FF" fill-opacity="0.09" stroke="#22E4FF" stroke-opacity="0.5"/><text x="340" y="248" text-anchor="middle" font-size="11" fill="#E6EDFF">React</text>
+<text x="28" y="282" font-size="12" font-weight="700" letter-spacing="2.5" fill="#22E4FF">VIEW REPOSITORY <tspan>↗<animate attributeName="dx" values="0;5;0" dur="1.6s" repeatCount="indefinite"/></tspan></text>
+</g>
+<rect x="1" y="1" width="438" height="298" rx="18" fill="none" stroke="url(#bd)" stroke-width="1.8" opacity="0.85"/>
+</svg>
