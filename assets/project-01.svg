@@ -17,15 +17,15 @@
 <g transform="translate(28 30)"><rect width="56" height="56" rx="16" fill="#F4C98B" fill-opacity="0.12" stroke="#F4C98B" stroke-opacity="0.6" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite"/></rect><g transform="translate(12.00 12.00) scale(1.3333)" fill="#F4C98B"><path d="M2 22v-2s5-2 10-2 10 2 10 2v2zm9.3-12.9c-1.2-3.9-7.3-3-7.3-3s.2 7.8 5.9 6.6C9.5 9.8 8 9 8 9c2.8 0 3 3.4 3 3.4V17h2v-4.2s0-3.9 3-4.9c0 0-2 3-2 5 7 .7 7-8.9 7-8.9s-8.9-1-9.7 5.1"/></g></g>
 <text x="414" y="42" text-anchor="end" font-size="12" letter-spacing="3" fill="#A5A9C4">PRJ_01</text>
 <g transform="translate(414 58)"><circle cx="-4" cy="0" r="3.4" fill="#F4C98B"><animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite"/></circle><text x="-14" y="4" text-anchor="end" font-size="10.5" letter-spacing="2" fill="#F4C98B">ACTIVE</text></g>
-<text x="28" y="124" font-family="'Orbitron','Rajdhani','Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">KrishiMitra AI</text>
-<text x="28" y="146" font-size="12.2" fill="#F4C98B" letter-spacing="0.4">Intelligent Agricultural Decision Support System</text>
-<text x="28" y="176" font-size="12.4" fill="#B6C3E8">An agricultural platform combining machine learning</text>
-<text x="28" y="195" font-size="12.4" fill="#B6C3E8">with indigenous farming practices to support crop</text>
-<text x="28" y="214" font-size="12.4" fill="#B6C3E8">recommendations and sustainable agriculture.</text>
+<text x="28" y="124" font-family="'Orbitron','Rajdhani','Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">Campus Fix</text>
+<text x="28" y="146" font-size="12.2" fill="#F4C98B" letter-spacing="0.4">Campus Issue Reporting Platform</text>
+<text x="28" y="176" font-size="12.4" fill="#B6C3E8">A student platform for reporting campus issues,</text>
+<text x="28" y="195" font-size="12.4" fill="#B6C3E8">sharing updates and following reported problems.</text>
+<text x="28" y="214" font-size="12.4" fill="#B6C3E8">Built as a practical web development project.</text>
 <rect x="28" y="232" width="65" height="24" rx="12" fill="#F4C98B" fill-opacity="0.09" stroke="#F4C98B" stroke-opacity="0.5"/><text x="60" y="248" text-anchor="middle" font-size="11" fill="#F2F2FA">Python</text>
-<rect x="100.6" y="232" width="107" height="24" rx="12" fill="#F4C98B" fill-opacity="0.09" stroke="#F4C98B" stroke-opacity="0.5"/><text x="154" y="248" text-anchor="middle" font-size="11" fill="#F2F2FA">Scikit-learn</text>
-<rect x="215.79999999999998" y="232" width="72" height="24" rx="12" fill="#F4C98B" fill-opacity="0.09" stroke="#F4C98B" stroke-opacity="0.5"/><text x="252" y="248" text-anchor="middle" font-size="11" fill="#F2F2FA">FastAPI</text>
-<rect x="295.5" y="232" width="72" height="24" rx="12" fill="#F4C98B" fill-opacity="0.09" stroke="#F4C98B" stroke-opacity="0.5"/><text x="331" y="248" text-anchor="middle" font-size="11" fill="#F2F2FA">Next.js</text>
+<rect x="100.6" y="232" width="107" height="24" rx="12" fill="#F4C98B" fill-opacity="0.09" stroke="#F4C98B" stroke-opacity="0.5"/><text x="154" y="248" text-anchor="middle" font-size="11" fill="#F2F2FA">HTML</text>
+<rect x="215.79999999999998" y="232" width="72" height="24" rx="12" fill="#F4C98B" fill-opacity="0.09" stroke="#F4C98B" stroke-opacity="0.5"/><text x="252" y="248" text-anchor="middle" font-size="11" fill="#F2F2FA">CSS</text>
+<rect x="295.5" y="232" width="72" height="24" rx="12" fill="#F4C98B" fill-opacity="0.09" stroke="#F4C98B" stroke-opacity="0.5"/><text x="331" y="248" text-anchor="middle" font-size="11" fill="#F2F2FA">JavaScript</text>
 <text x="28" y="282" font-size="12" font-weight="700" letter-spacing="2.5" fill="#F4C98B">VIEW REPOSITORY <tspan>↗<animate attributeName="dx" values="0;5;0" dur="1.6s" repeatCount="indefinite"/></tspan></text>
 </g>
 <rect x="1" y="1" width="438" height="298" rx="18" fill="none" stroke="url(#bd)" stroke-width="1.8" opacity="0.85"/>
