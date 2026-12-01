@@ -17,15 +17,15 @@
 <g transform="translate(28 30)"><rect width="56" height="56" rx="16" fill="#3DA5FF" fill-opacity="0.12" stroke="#3DA5FF" stroke-opacity="0.6" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite"/></rect><g transform="translate(12.00 12.00) scale(1.3333)" fill="#3DA5FF"><path d="M20 12h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2v-2h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0 1.22.86 2.61 1.33 4 1.33m0-6h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2V6h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0C17.22 5.53 18.61 6 20 6m0 12h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2v-2h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0 1.22.86 2.61 1.33 4 1.33"/></g></g>
 <text x="414" y="42" text-anchor="end" font-size="12" letter-spacing="3" fill="#A5A9C4">PRJ_03</text>
 <g transform="translate(414 58)"><circle cx="-4" cy="0" r="3.4" fill="#F4C98B"><animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite"/></circle><text x="-14" y="4" text-anchor="end" font-size="10.5" letter-spacing="2" fill="#F4C98B">ACTIVE</text></g>
-<text x="28" y="124" font-family="'Orbitron','Rajdhani','Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">AquaWatch AI</text>
-<text x="28" y="146" font-size="12.2" fill="#3DA5FF" letter-spacing="0.4">AI-Based Flood Prediction System</text>
-<text x="28" y="176" font-size="12.4" fill="#B6C3E8">A flood-prediction project focused on using data-</text>
-<text x="28" y="195" font-size="12.4" fill="#B6C3E8">driven methods to support flood-risk analysis and</text>
-<text x="28" y="214" font-size="12.4" fill="#B6C3E8">monitoring.</text>
+<text x="28" y="124" font-family="'Orbitron','Rajdhani','Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">Campus Find</text>
+<text x="28" y="146" font-size="12.2" fill="#3DA5FF" letter-spacing="0.4">Campus Discovery Platform</text>
+<text x="28" y="176" font-size="12.4" fill="#B6C3E8">A campus-focused project built to help students</text>
+<text x="28" y="195" font-size="12.4" fill="#B6C3E8">find useful campus information and resources.</text>
+<text x="28" y="214" font-size="12.4" fill="#B6C3E8">Created as part of my web development work.</text>
 <rect x="28" y="232" width="65" height="24" rx="12" fill="#3DA5FF" fill-opacity="0.09" stroke="#3DA5FF" stroke-opacity="0.5"/><text x="60" y="248" text-anchor="middle" font-size="11" fill="#F2F2FA">Python</text>
-<rect x="100.6" y="232" width="136" height="24" rx="12" fill="#3DA5FF" fill-opacity="0.09" stroke="#3DA5FF" stroke-opacity="0.5"/><text x="168" y="248" text-anchor="middle" font-size="11" fill="#F2F2FA">Machine Learning</text>
-<rect x="244.2" y="232" width="93" height="24" rx="12" fill="#3DA5FF" fill-opacity="0.09" stroke="#3DA5FF" stroke-opacity="0.5"/><text x="291" y="248" text-anchor="middle" font-size="11" fill="#F2F2FA">PostgreSQL</text>
-<rect x="345.2" y="232" width="72" height="24" rx="12" fill="#3DA5FF" fill-opacity="0.09" stroke="#3DA5FF" stroke-opacity="0.5"/><text x="381" y="248" text-anchor="middle" font-size="11" fill="#F2F2FA">Web Dev</text>
+<rect x="100.6" y="232" width="136" height="24" rx="12" fill="#3DA5FF" fill-opacity="0.09" stroke="#3DA5FF" stroke-opacity="0.5"/><text x="168" y="248" text-anchor="middle" font-size="11" fill="#F2F2FA">CSS</text>
+<rect x="244.2" y="232" width="93" height="24" rx="12" fill="#3DA5FF" fill-opacity="0.09" stroke="#3DA5FF" stroke-opacity="0.5"/><text x="291" y="248" text-anchor="middle" font-size="11" fill="#F2F2FA">JavaScript</text>
+<rect x="345.2" y="232" width="72" height="24" rx="12" fill="#3DA5FF" fill-opacity="0.09" stroke="#3DA5FF" stroke-opacity="0.5"/><text x="381" y="248" text-anchor="middle" font-size="11" fill="#F2F2FA">HTML</text>
 <text x="28" y="282" font-size="12" font-weight="700" letter-spacing="2.5" fill="#3DA5FF">VIEW REPOSITORY <tspan>↗<animate attributeName="dx" values="0;5;0" dur="1.6s" repeatCount="indefinite"/></tspan></text>
 </g>
 <rect x="1" y="1" width="438" height="298" rx="18" fill="none" stroke="url(#bd)" stroke-width="1.8" opacity="0.85"/>
