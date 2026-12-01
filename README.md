@@ -94,7 +94,7 @@ A project focused on helping students organise marks and plan academic performan
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Powerfulcourt274&hide_border=false&border_radius=16&background=11162B&stroke=1C2850&ring=78DCCB&fire=F2A7C6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=78DCCB&sideLabels=A78BFA&dates=8091BB" width="82%" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Powerfulcourt274&hide_border=false&border_radius=16&background=11162B&stroke=343451&ring=78DCCB&fire=F2A7C6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=78DCCB&sideLabels=A78BFA&dates=A5A9C4" width="82%" alt="GitHub contribution streak" />
 
 <br/><br/>
 
@@ -114,7 +114,7 @@ A project focused on helping students organise marks and plan academic performan
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:11162B,50:17264A,100:321B55&height=110&section=footer" width="100%" alt="Midnight gradient footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:11162B,50:252943,100:3B315A&height=110&section=footer" width="100%" alt="Midnight gradient footer" />
 
 <sub><i>Learn consistently. Build thoughtfully. Improve every day.</i></sub>
 
