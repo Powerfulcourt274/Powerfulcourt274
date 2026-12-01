@@ -10,8 +10,8 @@ Usage:
 import sys, os, json, urllib.request, random, datetime
 from xml.sax.saxutils import escape as esc
 
-CYAN, VIOLET, PINK, LIME = "#22E4FF", "#8B5CF6", "#FF3D9A", "#B6FF3B"
-TEXT, MUTED, STROKE = "#E6EDFF", "#8091BB", "#1C2850"
+CYAN, VIOLET, PINK, LIME = "#78DCCB", "#A78BFA", "#F2A7C6", "#F4C98B"
+TEXT, MUTED, STROKE = "#F2F2FA", "#A5A9C4", "#343451"
 MONO = "'JetBrains Mono','Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace"
 DISPLAY = "'Orbitron','Rajdhani','Segoe UI','Inter','Helvetica Neue',Arial,sans-serif"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets")
@@ -87,9 +87,9 @@ def mock():
 # --------------------------------------------------------------- shared bits
 def head(w, h, defs=""):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" font-family="{MONO}">'
-            f'<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080D20"/><stop offset="1" stop-color="#0F0A26"/></linearGradient>'
+            f'<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11162B"/><stop offset="1" stop-color="#1B1A35"/></linearGradient>'
             f'<linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="{CYAN}"/><stop offset="0.55" stop-color="{VIOLET}"/><stop offset="1" stop-color="{PINK}" stop-opacity="0"/></linearGradient>'
-            f'<pattern id="gr" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#2A3A70" stroke-width="0.6" opacity="0.35"/></pattern>'
+            f'<pattern id="gr" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#343451" stroke-width="0.6" opacity="0.35"/></pattern>'
             f'<filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
             f'{defs}</defs>'
             f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="18" fill="url(#bg)" stroke="{STROKE}" stroke-width="1.5"/>'
@@ -168,7 +168,7 @@ def trophies(d):
         hexp = "M0,-26 L22.5,-13 L22.5,13 L0,26 L-22.5,13 L-22.5,-13 Z"
         o.append(
             f'<g transform="translate({x} {y})" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="{beg:.2f}s" fill="freeze"/>'
-            f'<rect width="{tw}" height="{th_}" rx="14" fill="#0E1530" stroke="{c}" stroke-opacity="0.5" stroke-width="1.3"><animate attributeName="stroke-opacity" values="0.25;0.9;0.25" dur="{3+i*0.3:.1f}s" repeatCount="indefinite"/></rect>'
+            f'<rect width="{tw}" height="{th_}" rx="14" fill="#20243B" stroke="{c}" stroke-opacity="0.5" stroke-width="1.3"><animate attributeName="stroke-opacity" values="0.25;0.9;0.25" dur="{3+i*0.3:.1f}s" repeatCount="indefinite"/></rect>'
             f'<g transform="translate(46 50)"><path d="{hexp}" fill="{c}" fill-opacity="0.14" stroke="{c}" stroke-width="2" filter="url(#gl)"><animateTransform attributeName="transform" type="scale" values="1;1.07;1" dur="{3+i*0.2:.1f}s" repeatCount="indefinite"/></path>'
             f'<text y="9" text-anchor="middle" font-family="{DISPLAY}" font-size="24" font-weight="900" fill="#fff">{r}</text></g>'
             f'<text x="86" y="44" font-size="26" font-weight="800" fill="#fff">{v}</text>'
@@ -194,7 +194,7 @@ def top_repos(d):
             f'<text x="0" y="20" font-size="11" fill="{MUTED}">{i+1:02d}</text>'
             f'<text x="34" y="20" font-size="15" font-weight="700" fill="#fff">{esc(t["name"][:26])}</text>'
             f'<circle cx="36" cy="36" r="4.5" fill="{t["color"]}"/><text x="48" y="40" font-size="11" fill="{MUTED}">{esc(t["lang"])}</text>'
-            f'<rect x="250" y="14" width="{W-60-250}" height="12" rx="6" fill="#141C3D"/>'
+            f'<rect x="250" y="14" width="{W-60-250}" height="12" rx="6" fill="#252943"/>'
             f'<rect x="250" y="14" width="0" height="12" rx="6" fill="url(#bar{i})" filter="url(#gl)"><animate attributeName="width" values="0;{bw:.1f}" dur="1.4s" begin="{beg+0.3:.1f}s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>'
             f'<text x="{W-60}" y="42" text-anchor="end" font-size="12" font-weight="700" fill="{CYAN}">{t["n"]} commits</text></g>')
     defs = "".join(f'<linearGradient id="bar{i}" x1="0" x2="1"><stop offset="0" stop-color="{CYAN}"/><stop offset="1" stop-color="{VIOLET}"/></linearGradient>' for i in range(len(top)))
@@ -215,7 +215,7 @@ def stats_card(d):
         y = 92 + i * 33
         o.append(f'<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="{i*0.12:.2f}s" fill="freeze"/>'
                  f'<circle cx="38" cy="{y-4}" r="4" fill="{c}" filter="url(#gl)"><animate attributeName="opacity" values="1;0.3;1" dur="{2+i*0.3:.1f}s" repeatCount="indefinite"/></circle>'
-                 f'<text x="54" y="{y}" font-size="13.5" fill="#C9D6FF">{esc(lab)}</text>'
+                 f'<text x="54" y="{y}" font-size="13.5" fill="#E2E4F4">{esc(lab)}</text>'
                  f'<line x1="{54+len(lab)*8.4+8:.0f}" x2="{W-110}" y1="{y-4}" y2="{y-4}" stroke="{STROKE}" stroke-dasharray="2 5"/>'
                  f'<text x="{W-30}" y="{y}" text-anchor="end" font-size="16" font-weight="800" fill="{c}">{v}</text></g>')
     o.append("</svg>")
@@ -228,7 +228,7 @@ def languages_card(d):
     tot = sum(x[1] for x in d["langs"]) or 1
     o = [head(W, H), title(W, "TOP LANGUAGES", "BY CODE SIZE")]
     bx, bw = 30, W - 60
-    o.append(f'<rect x="{bx}" y="82" width="{bw}" height="14" rx="7" fill="#141C3D"/>')
+    o.append(f'<rect x="{bx}" y="82" width="{bw}" height="14" rx="7" fill="#252943"/>')
     x = bx
     for i, (n, sz, c) in enumerate(langs):
         w = bw * sz / tot
@@ -239,8 +239,8 @@ def languages_card(d):
         pct = 100 * sz / tot
         o.append(f'<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="{0.3+i*0.12:.2f}s" fill="freeze"/>'
                  f'<circle cx="38" cy="{y-4}" r="5" fill="{c}" filter="url(#gl)"/>'
-                 f'<text x="54" y="{y}" font-size="13.5" fill="#C9D6FF">{esc(n)}</text>'
-                 f'<rect x="200" y="{y-12}" width="140" height="8" rx="4" fill="#141C3D"/>'
+                 f'<text x="54" y="{y}" font-size="13.5" fill="#E2E4F4">{esc(n)}</text>'
+                 f'<rect x="200" y="{y-12}" width="140" height="8" rx="4" fill="#252943"/>'
                  f'<rect x="200" y="{y-12}" width="0" height="8" rx="4" fill="{c}"><animate attributeName="width" values="0;{140*pct/100:.1f}" dur="1s" begin="{0.5+i*0.12:.2f}s" fill="freeze"/></rect>'
                  f'<text x="{W-30}" y="{y}" text-anchor="end" font-size="13" font-weight="800" fill="#fff">{pct:.1f}%</text></g>')
     o.append("</svg>")
