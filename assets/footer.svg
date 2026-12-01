@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace">
 <defs>
-<linearGradient id="fb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#080D20"/><stop offset="1" stop-color="#150B33"/></linearGradient>
-<linearGradient id="w1" x1="0" x2="1"><stop offset="0" stop-color="#22E4FF" stop-opacity="0.55"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0.55"/></linearGradient>
-<linearGradient id="w2" x1="0" x2="1"><stop offset="0" stop-color="#8B5CF6" stop-opacity="0.5"/><stop offset="1" stop-color="#FF3D9A" stop-opacity="0.5"/></linearGradient>
-<linearGradient id="w3" x1="0" x2="1"><stop offset="0" stop-color="#FF3D9A" stop-opacity="0.35"/><stop offset="1" stop-color="#22E4FF" stop-opacity="0.35"/></linearGradient>
-<linearGradient id="tg" gradientUnits="userSpaceOnUse" x1="150" x2="750" spreadMethod="reflect"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#22E4FF"/><stop offset="1" stop-color="#FF3D9A"/>
+<linearGradient id="fb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11162B"/><stop offset="1" stop-color="#150B33"/></linearGradient>
+<linearGradient id="w1" x1="0" x2="1"><stop offset="0" stop-color="#78DCCB" stop-opacity="0.55"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0.55"/></linearGradient>
+<linearGradient id="w2" x1="0" x2="1"><stop offset="0" stop-color="#A78BFA" stop-opacity="0.5"/><stop offset="1" stop-color="#F2A7C6" stop-opacity="0.5"/></linearGradient>
+<linearGradient id="w3" x1="0" x2="1"><stop offset="0" stop-color="#F2A7C6" stop-opacity="0.35"/><stop offset="1" stop-color="#78DCCB" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="tg" gradientUnits="userSpaceOnUse" x1="150" x2="750" spreadMethod="reflect"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#78DCCB"/><stop offset="1" stop-color="#F2A7C6"/>
 <animateTransform attributeName="gradientTransform" type="translate" values="0 0;-600 0" dur="6s" repeatCount="indefinite"/></linearGradient>
 <filter id="gl" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <clipPath id="fc"><rect width="900" height="230" rx="18"/></clipPath>
@@ -57,11 +57,11 @@
 <circle cx="213" cy="107" r="1.1" fill="#fff"><animate attributeName="opacity" values="0.1;1;0.1" dur="4.3s" begin="-2.6s" repeatCount="indefinite"/></circle>
 <circle cx="438" cy="135" r="1.1" fill="#fff"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.9s" begin="-2.7s" repeatCount="indefinite"/></circle>
 <circle cx="188" cy="32" r="1.1" fill="#fff"><animate attributeName="opacity" values="0.1;1;0.1" dur="4.0s" begin="-1.8s" repeatCount="indefinite"/></circle>
-<text x="450.0" y="70" text-anchor="middle" font-size="12" letter-spacing="5" fill="#8091BB">&lt;/&gt; TRANSMISSION END</text>
+<text x="450.0" y="70" text-anchor="middle" font-size="12" letter-spacing="5" fill="#A5A9C4">&lt;/&gt; TRANSMISSION END</text>
 <text x="450.0" y="112" text-anchor="middle" font-family="'Orbitron','Rajdhani','Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="800" fill="url(#tg)" filter="url(#gl)" letter-spacing="2" textLength="640" lengthAdjust="spacingAndGlyphs">Building today what I imagine for tomorrow.</text>
 <text x="450.0" y="142" text-anchor="middle" font-size="13" letter-spacing="3" fill="#B6C3E8">CODE · BUILD · LEARN · REPEAT</text>
 <path d="M0 168 q95.0 -18 190.0 0 q95.0 18 190.0 0 q95.0 -18 190.0 0 q95.0 18 190.0 0 q95.0 -18 190.0 0 q95.0 18 190.0 0 q95.0 -18 190.0 0 q95.0 18 190.0 0 q95.0 -18 190.0 0 q95.0 18 190.0 0 q95.0 -18 190.0 0 q95.0 18 190.0 0 V230 H0z" fill="url(#w3)"><animateTransform attributeName="transform" type="translate" from="-380 0" to="0 0" dur="14s" repeatCount="indefinite"/></path>
 <path d="M0 180 q75.0 -22 150.0 0 q75.0 22 150.0 0 q75.0 -22 150.0 0 q75.0 22 150.0 0 q75.0 -22 150.0 0 q75.0 22 150.0 0 q75.0 -22 150.0 0 q75.0 22 150.0 0 q75.0 -22 150.0 0 q75.0 22 150.0 0 q75.0 -22 150.0 0 q75.0 22 150.0 0 q75.0 -22 150.0 0 q75.0 22 150.0 0 q75.0 -22 150.0 0 q75.0 22 150.0 0 V230 H0z" fill="url(#w1)"><animateTransform attributeName="transform" type="translate" from="0 0" to="-300 0" dur="10s" repeatCount="indefinite"/></path>
 <path d="M0 194 q60.0 -18 120.0 0 q60.0 18 120.0 0 q60.0 -18 120.0 0 q60.0 18 120.0 0 q60.0 -18 120.0 0 q60.0 18 120.0 0 q60.0 -18 120.0 0 q60.0 18 120.0 0 q60.0 -18 120.0 0 q60.0 18 120.0 0 q60.0 -18 120.0 0 q60.0 18 120.0 0 q60.0 -18 120.0 0 q60.0 18 120.0 0 q60.0 -18 120.0 0 q60.0 18 120.0 0 q60.0 -18 120.0 0 q60.0 18 120.0 0 V230 H0z" fill="url(#w2)"><animateTransform attributeName="transform" type="translate" from="-240 0" to="0 0" dur="7s" repeatCount="indefinite"/></path>
-<rect width="900" height="230" rx="18" fill="none" stroke="#1C2850" stroke-width="3"/></g>
+<rect width="900" height="230" rx="18" fill="none" stroke="#343451" stroke-width="3"/></g>
 </svg>
