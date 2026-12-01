@@ -2,18 +2,18 @@
 
 <img src="assets/banner.svg" width="100%" alt="N. Kartick Kumar — Computer Science Engineering student" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22E4FF&center=true&vCenter=true&width=760&height=48&lines=%3E+Python+Developer;%3E+Learning+C+and+Web+Development;%3E+Building+Practical+Projects;%3E+Learning+One+Commit+At+A+Time" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=78DCCB&center=true&vCenter=true&width=760&height=48&lines=%3E+Python+Developer;%3E+Learning+C+and+Web+Development;%3E+Building+Practical+Projects;%3E+Learning+One+Commit+At+A+Time" alt="Animated introduction" />
 
 <br/>
 
-<a href="https://github.com/Powerfulcourt274"><img src="https://img.shields.io/badge/GitHub-0A0E1F?style=for-the-badge&logo=github&logoColor=22E4FF" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/n-kartick-kumar-165350438/"><img src="https://img.shields.io/badge/LinkedIn-0A0E1F?style=for-the-badge&logo=linkedin&logoColor=22E4FF" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/calm.essance/?hl=en"><img src="https://img.shields.io/badge/Instagram-0A0E1F?style=for-the-badge&logo=instagram&logoColor=FF3D9A" alt="Instagram" /></a>
+<a href="https://github.com/Powerfulcourt274"><img src="https://img.shields.io/badge/GitHub-11162B?style=for-the-badge&logo=github&logoColor=78DCCB" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/n-kartick-kumar-165350438/"><img src="https://img.shields.io/badge/LinkedIn-11162B?style=for-the-badge&logo=linkedin&logoColor=78DCCB" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/calm.essance/?hl=en"><img src="https://img.shields.io/badge/Instagram-11162B?style=for-the-badge&logo=instagram&logoColor=F2A7C6" alt="Instagram" /></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Powerfulcourt274&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge&labelColor=0A0E1F" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Powerfulcourt274?label=FOLLOWERS&style=for-the-badge&color=22E4FF&labelColor=0A0E1F&logo=github&logoColor=22E4FF" alt="GitHub followers" />
+<img src="https://komarev.com/ghpvc/?username=Powerfulcourt274&label=PROFILE%20VIEWS&color=A78BFA&style=for-the-badge&labelColor=11162B" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Powerfulcourt274?label=FOLLOWERS&style=for-the-badge&color=78DCCB&labelColor=11162B&logo=github&logoColor=78DCCB" alt="GitHub followers" />
 
 </div>
 
@@ -87,14 +87,14 @@ A project focused on helping students organise marks and plan academic performan
 
 <div align="center">
 
-## 04 — GITHUB TELEMETRY
+## 04 — GITHUB OVERVIEW
 
 <img src="assets/stats.svg" width="49%" alt="GitHub statistics" />
 <img src="assets/languages.svg" width="49%" alt="Top languages" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Powerfulcourt274&hide_border=false&border_radius=16&background=0A0E1F&stroke=1C2850&ring=22E4FF&fire=FF3D9A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22E4FF&sideLabels=8B5CF6&dates=8091BB" width="82%" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Powerfulcourt274&hide_border=false&border_radius=16&background=11162B&stroke=1C2850&ring=78DCCB&fire=F2A7C6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=78DCCB&sideLabels=A78BFA&dates=8091BB" width="82%" alt="GitHub contribution streak" />
 
 <br/><br/>
 
@@ -114,8 +114,8 @@ A project focused on helping students organise marks and plan academic performan
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E1F,50:17264A,100:321B55&height=110&section=footer" width="100%" alt="Midnight gradient footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:11162B,50:17264A,100:321B55&height=110&section=footer" width="100%" alt="Midnight gradient footer" />
 
-<sub><i>Building today, learning for tomorrow.</i></sub>
+<sub><i>Learn consistently. Build thoughtfully. Improve every day.</i></sub>
 
 </div>
