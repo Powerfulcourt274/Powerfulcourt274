@@ -66,14 +66,14 @@ Currently strengthening my foundations in Python, C, and web development.
 
 <br/>
 
-<img src="assets/stats.svg?v=5a6f468" width="49%" alt="GitHub statistics" />
-<img src="assets/languages.svg" width="49%" alt="Top programming languages" />
+<img src="assets/stats.svg?v=1fc8511" width="49%" alt="GitHub statistics" />
+<img src="assets/languages.svg?v=dbadead" width="49%" alt="Top programming languages" />
 
 <img src="https://streak-stats.demolab.com?user=Powerfulcourt274&hide_border=false&border_radius=16&background=11162B&stroke=343451&ring=78DCCB&fire=F2A7C6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=78DCCB&sideLabels=A78BFA&dates=A5A9C4" width="82%" alt="GitHub contribution streak" />
 
-<img src="assets/activity.svg" width="100%" alt="Contribution activity" />
-<img src="assets/trophies.svg" width="100%" alt="GitHub achievements" />
-<img src="assets/top-repos.svg" width="100%" alt="Top repositories" />
+<img src="assets/activity.svg?v=b98ba7a" width="100%" alt="Contribution activity" />
+<img src="assets/trophies.svg?v=9eabd62" width="100%" alt="GitHub achievements" />
+<img src="assets/top-repos.svg?v=add2d41" width="100%" alt="Top repositories" />
 
 </div>
 
