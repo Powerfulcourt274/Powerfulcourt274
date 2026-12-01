@@ -34,9 +34,9 @@ Currently strengthening my foundations in Python, C, and web development.
 <div align="center"><img src="assets/h-stack.svg" width="100%" alt="02 — Tech arsenal" /></div>
 
 <div align="center">
-<img src="assets/marquee.svg" width="100%" alt="Continuously scrolling technology ticker" />
+<img src="assets/marquee.svg?v=9fa4b60" width="100%" alt="Continuously scrolling technology ticker" />
 <br/>
-<img src="assets/stack.svg" width="100%" alt="Technology skills grouped by category" />
+<img src="assets/stack.svg?v=84ec3ca" width="100%" alt="Technology skills grouped by category" />
 </div>
 
 <br/>
@@ -66,7 +66,7 @@ Currently strengthening my foundations in Python, C, and web development.
 
 <br/>
 
-<img src="assets/stats.svg" width="49%" alt="GitHub statistics" />
+<img src="assets/stats.svg?v=5a6f468" width="49%" alt="GitHub statistics" />
 <img src="assets/languages.svg" width="49%" alt="Top programming languages" />
 
 <img src="https://streak-stats.demolab.com?user=Powerfulcourt274&hide_border=false&border_radius=16&background=11162B&stroke=343451&ring=78DCCB&fire=F2A7C6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=78DCCB&sideLabels=A78BFA&dates=A5A9C4" width="82%" alt="GitHub contribution streak" />
