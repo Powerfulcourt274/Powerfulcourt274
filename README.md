@@ -1,97 +1,109 @@
- <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=N.KARTICK%20KUMAR&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Engineering%20Student&descAlignY=58&animation=fadeIn" alt="Kartick Kumar banner"/>
-</p>
+<div align="center">
 
-<h3 align="center">Hi there 👋</h3>
+<img src="assets/banner.svg" width="100%" alt="N. Kartick Kumar — Computer Science Engineering student" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+Developer;Learning+Web+Development;Building+Projects+and+Learning+Every+Day" alt="Typing animation"/>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22E4FF&center=true&vCenter=true&width=760&height=48&lines=%3E+Python+Developer;%3E+Learning+C+and+Web+Development;%3E+Building+Practical+Projects;%3E+Learning+One+Commit+At+A+Time" alt="Animated introduction" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Powerfulcourt274&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/Powerfulcourt274?style=for-the-badge&color=blue" alt="GitHub followers"/>
-</p>
+<br/>
 
----
+<a href="https://github.com/Powerfulcourt274"><img src="https://img.shields.io/badge/GitHub-0A0E1F?style=for-the-badge&logo=github&logoColor=22E4FF" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/n-kartick-kumar-165350438/"><img src="https://img.shields.io/badge/LinkedIn-0A0E1F?style=for-the-badge&logo=linkedin&logoColor=22E4FF" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/calm.essance/?hl=en"><img src="https://img.shields.io/badge/Instagram-0A0E1F?style=for-the-badge&logo=instagram&logoColor=FF3D9A" alt="Instagram" /></a>
 
-## 👨‍💻 About Me
+<br/><br/>
 
-- 🎓 B.Tech Computer Science Engineering student at **Bennett University**
-- 💻 Interested in programming, web development, and technology
-- 🐍 Currently working with Python and learning C, HTML, CSS, and JavaScript
-- 🚀 Building projects to improve my development skills
-- 🌱 Focused on learning, experimenting, and improving every day
+<img src="https://komarev.com/ghpvc/?username=Powerfulcourt274&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge&labelColor=0A0E1F" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Powerfulcourt274?label=FOLLOWERS&style=for-the-badge&color=22E4FF&labelColor=0A0E1F&logo=github&logoColor=22E4FF" alt="GitHub followers" />
 
----
+</div>
 
-## 🛠️ Tech Stack
+<div align="center">
+
+## 01 — ABOUT ME
+
+</div>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,html,css,js,git,github,vscode,firebase,figma,vercel&perline=6" alt="Technology stack"/>
+I'm a Computer Science Engineering student at <b>Bennett University</b>.<br/>
+I enjoy learning by building practical projects and exploring how software works.<br/>
+Currently strengthening my foundations in Python, C, and web development.
 </p>
 
----
+<div align="center">
 
-## 🚀 Featured Projects
+## 02 — TECH STACK
 
-### ♻️ ZERO — Recycling Marketplace
+<img src="https://skillicons.dev/icons?i=python,c,html,css,js,git,github,vscode,figma&perline=9" alt="Python, C, HTML, CSS, JavaScript, Git, GitHub, VS Code and Figma" />
 
-A recycling marketplace project designed to connect users with recycling opportunities and scrap vendors.
+## 03 — FEATURED PROJECTS
 
-### 🏫 CampusFix
+</div>
 
-A campus issue-reporting platform where students can report campus problems and administrators can manage reported issues.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <a href="https://github.com/Powerfulcourt274/campus-fix">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-CampusFix-blue?style=for-the-badge&logo=github" alt="View CampusFix project"/>
-  </a>
-</p>
+### 🏫 Campus Fix
 
----
+A campus issue-reporting platform where students can submit problems and follow campus-related reports.
 
-## 📊 GitHub Statistics
+[VIEW PROJECT](https://github.com/Powerfulcourt274/campus-fix)
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Powerfulcourt274&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Powerfulcourt274&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-</p>
+</td>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Powerfulcourt274&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
+### 📍 Campus-find
 
----
+A campus-focused project built as part of my web development work.
 
-## 🐍 Contribution Activity
+[VIEW PROJECT](https://github.com/Powerfulcourt274/Campus-find)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Powerfulcourt274/Powerfulcourt274/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
-</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
----
+### 📈 Smart Marks and GPA Planner
 
-## 🌐 Connect With Me
+A project focused on helping students organise marks and plan academic performance.
 
-<p align="center">
-  <a href="https://github.com/Powerfulcourt274">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/n-kartick-kumar-165350438/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/calm.essance/?hl=en">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-</p>
+[VIEW PROJECT](https://github.com/Powerfulcourt274/SMART-MARKS-AND-GPA-PLANNER)
 
----
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <i>"Learning something new every day and turning ideas into projects."</i>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" alt="Footer banner"/>
-</p>
+## 04 — GITHUB TELEMETRY
+
+<img src="assets/stats.svg" width="49%" alt="GitHub statistics" />
+<img src="assets/languages.svg" width="49%" alt="Top languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=Powerfulcourt274&hide_border=false&border_radius=16&background=0A0E1F&stroke=1C2850&ring=22E4FF&fire=FF3D9A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22E4FF&sideLabels=8B5CF6&dates=8091BB" width="82%" alt="GitHub contribution streak" />
+
+<br/><br/>
+
+<img src="assets/activity.svg" width="100%" alt="Contribution activity over the last 30 days" />
+<img src="assets/trophies.svg" width="100%" alt="GitHub achievements and activity milestones" />
+<img src="assets/top-repos.svg" width="100%" alt="Top repositories by commits" />
+
+## 05 — CONTRIBUTION SNAKE
+
+<img src="https://raw.githubusercontent.com/Powerfulcourt274/Powerfulcourt274/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+
+## 06 — LET'S CONNECT
+
+<a href="https://github.com/Powerfulcourt274">GitHub</a> &nbsp;•&nbsp;
+<a href="https://www.linkedin.com/in/n-kartick-kumar-165350438/">LinkedIn</a> &nbsp;•&nbsp;
+<a href="https://www.instagram.com/calm.essance/?hl=en">Instagram</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E1F,50:17264A,100:321B55&height=110&section=footer" width="100%" alt="Midnight gradient footer" />
+
+<sub><i>Building today, learning for tomorrow.</i></sub>
+
+</div>
