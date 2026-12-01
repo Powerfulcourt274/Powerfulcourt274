@@ -9,6 +9,7 @@
 <a href="https://github.com/Powerfulcourt274"><img src="assets/social-github.svg" height="56" alt="GitHub profile" /></a>
 <a href="https://www.linkedin.com/in/n-kartick-kumar-165350438/"><img src="assets/social-linkedin.svg" height="56" alt="LinkedIn profile" /></a>
 <a href="https://www.instagram.com/calm.essance/?hl=en"><img src="assets/social-instagram.svg" height="56" alt="Instagram profile" /></a>
+<a href="mailto:kartickkumar274@gmail.com"><img src="assets/social-email.svg" height="56" alt="Email Kartick" /></a>
 
 <br/><br/>
 
@@ -24,9 +25,28 @@
 <div align="center"><img src="assets/terminal.svg" width="100%" alt="Animated terminal introduction for N. Kartick Kumar" /></div>
 
 <p align="center">
-I'm a Computer Science Engineering student at <b>Bennett University</b>.<br/>
-I enjoy learning by building practical projects and exploring how software works.<br/>
-Currently strengthening my foundations in Python, C, and web development.
+<b>N. Kartick Kumar</b> · Computer Science Engineering student · India<br/>
+Studied at <b>PM SHRI Kendriya Vidyalaya</b> and currently pursuing B.Tech CSE at <b>Bennett University</b>.<br/>
+A developer and curious builder exploring software, web development, game development and AI.
+</p>
+
+<div align="center">
+
+| | |
+|:--|:--|
+| 🎓 **Education** | B.Tech in Computer Science Engineering · Bennett University |
+| 🏫 **School** | PM SHRI Kendriya Vidyalaya |
+| 📍 **Based in** | India |
+| 💻 **Focus** | Python, C/C++, Java, JavaScript, web development and problem solving |
+| 🧩 **Exploring** | Godot, game development, machine learning, cloud and full-stack development |
+| 🛠️ **Tools & Platforms** | Git, GitHub, VS Code, Figma, Canva, Google Cloud and Vercel |
+| 🚀 **Projects** | ZERO Recycling Marketplace, Campus Fix, Campus Find, Smart Marks & GPA Planner |
+| 🏆 **Experience** | Smart India Hackathon 2026 participant; qualified two rounds |
+
+</div>
+
+<p align="center">
+I learn best by building, experimenting, debugging and improving one project at a time.
 </p>
 
 <br/>
