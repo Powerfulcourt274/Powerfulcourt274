@@ -31,9 +31,21 @@ Currently strengthening my foundations in Python, C, and web development.
 
 <div align="center">
 
-## 02 — TECH STACK
+## 02 — TECH ARSENAL
 
-<img src="https://skillicons.dev/icons?i=python,c,html,css,js,git,github,vscode,figma&perline=9" alt="Python, C, HTML, CSS, JavaScript, Git, GitHub, VS Code and Figma" />
+### Languages
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css,mysql&perline=8" alt="Python, C, C++, Java, JavaScript, HTML, CSS and MySQL" />
+
+### Frontend
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&perline=3" alt="React, Next.js and Tailwind CSS" />
+
+### Backend and Databases
+<img src="https://skillicons.dev/icons?i=nodejs,django,flask,mysql,mongodb,sqlite&perline=6" alt="Node.js, Django, Flask, MySQL, MongoDB and SQLite" />
+
+### Tools, Design and Cloud
+<img src="https://skillicons.dev/icons?i=git,github,vscode,windows,figma,canva,googlecloud,vercel&perline=8" alt="Git, GitHub, VS Code, Windows, Figma, Canva, Google Cloud and Vercel" />
+
+**Also exploring:** DOM Manipulation · Google Gemini API · Machine Learning · Prompt Engineering · SQL · CSS Grid
 
 ## 03 — FEATURED PROJECTS
 
